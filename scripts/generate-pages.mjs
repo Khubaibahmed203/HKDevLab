@@ -62,6 +62,7 @@ function footer() {
     <nav aria-label="Footer">
       <ul>
         ${NAV.map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join('\n        ')}
+        <li><a href="/privacy.html">Privacy</a></li>
       </ul>
       <ul class="foot__services">
         ${SERVICES.map((s) => `<li><a href="/services/${s.slug}">${esc(s.name)}</a></li>`).join('\n        ')}
@@ -251,6 +252,12 @@ ${PAGES.map((pg) => `  <url>
     <changefreq>${pg.changefreq}</changefreq>
     <priority>${pg.priority.toFixed(1)}</priority>
   </url>`).join('\n')}
+  <url>
+    <loc>${esc(`${ORIGIN}/privacy.html`)}</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
 `;
 writeFileSync(resolve(root, 'public/sitemap.xml'), sitemap);
