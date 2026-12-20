@@ -258,6 +258,12 @@ ${PAGES.map((pg) => `  <url>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>${esc(`${ORIGIN}/seo-platform.html`)}</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
 `;
 writeFileSync(resolve(root, 'public/sitemap.xml'), sitemap);
