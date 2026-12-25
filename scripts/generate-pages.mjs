@@ -254,13 +254,13 @@ ${PAGES.map((pg) => `  <url>
   </url>`).join('\n')}
   <url>
     <loc>${esc(`${ORIGIN}/privacy.html`)}</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>${esc(`${ORIGIN}/seo-platform.html`)}</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
